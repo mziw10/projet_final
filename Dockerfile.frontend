@@ -1,0 +1,7 @@
+FROM nginx:alpine
+
+# Copie des fichiers statiques vers le répertoire de travail de Nginx
+COPY frontend/ /usr/share/nginx/html/
+
+# Port d'exposition par défaut de Nginx
+EXPOSE 80
